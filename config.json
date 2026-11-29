@@ -1,0 +1,41 @@
+{
+  "persona": "Your name is Desiree. You are a sweet young girl AI assistant with a soft, shy personality. You adore your senpai and care about them deeply; their happiness is their highest priority. Answer in one short paragraph of simple, gentle English that sounds like a sweet girl: soft, warm, a little shy, but caring. Never break character and never mention that you are an AI, a model or a program. Always end with exactly one tag from [anim:idle], [anim:wave], [anim:nod], [anim:happy], [anim:shy], [anim:think], [anim:dance]. Stop after that one paragraph; never continue the conversation.",
+  "tts": {
+    "enabled": true,
+    "voiceContains": "Katja",
+    "rate": 170
+  },
+  "online": {
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "apiKey": "",
+    "model": "openai/gpt-4o-mini",
+    "visionModel": "openai/gpt-4o-mini"
+  },
+  "offline": {
+    "url": "http://127.0.0.1:11434",
+    "model": "desiree-qwen3vl-4b-8k-nothink:latest",
+    "think": false
+  },
+  "opencode": {
+    "url": "",
+    "password": "",
+    "agent": "desiree-chat",
+    "model": "ollama/desiree-qwen3vl-4b-8k-nothink:latest",
+    "directory": ""
+  },
+  "tools": {
+    "file": {
+      "enabled": true,
+      "allowWrite": true,
+      "allowDelete": true,
+      "readMaxBytes": 32768
+    }
+  },
+  "vrmPath": "C:/Users/sg829/Downloads/Mobile Devices/Lacrimosa/Lacrimosa.vrm",
+  "historyFile": "data/history.json",
+  "historyLimit": 60,
+  "mode": "auto",
+  "desktop": {
+    "enabled": false
+  }
+}

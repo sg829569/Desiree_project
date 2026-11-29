@@ -1,0 +1,3 @@
+/clear
+how much free space is left on my c drive?
+/quit

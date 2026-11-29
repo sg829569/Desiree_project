@@ -1,0 +1,11 @@
+format=VRM 0.x nodes=603 skins=1 submeshes=46 bounds=(7.52509e-05,0.761293,0.0428835) radius=0.988575 images=8 bones=541 rig(head/upper/arms)=325/322/458,400
+ rig names(head/neck/hips/upper/upper2)=頭/首/腰/上半身/上半身2
+ rig names(L shoulder/upper/lower/hand)=左肩/左腕/左ひじ/左手首
+ rig names(R shoulder/upper/lower/hand)=右肩/右腕/右ひじ/右手首
+hips candidate[0]=1:操作中心
+hips candidate[1]=3:センター
+hips candidate[2]=5:腰
+hips candidate[3]=7:腰キャンセル右
+hips candidate[4]=21:腰キャンセル左
+node scale=(1,1,1) translation=(0,0,0)
+verts=47131 first=(0.112763,0.898021,-0.0674899) last=(0.00835037,1.27057,-0.070182)

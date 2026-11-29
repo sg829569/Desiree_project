@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "desiree-chat-fast": {
+          "name": "Desiree 4B 8K - no thinking",
+          "modelID": "desiree-qwen3vl-4b-8k:latest",
+          "options": {
+            "reasoningEffort": "none"
+          }
+        }
+      }
+    }
+  }
+}

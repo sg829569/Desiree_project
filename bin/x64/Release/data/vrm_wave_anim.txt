@@ -1,0 +1,10 @@
+clip=wave clipTime=0.267262 time=0.267262 speech=0
+head node=325 slot=9 offset=(0.0628213,0.00115268,-0.00226283) rotation=1.42738deg
+upperBody node=322 slot=6 offset=(0.000863314,0.000361562,0) rotation=0.0279765deg
+hips node=5 slot=4 offset=(0,0.000361323,0) rotation=0deg
+leftUpperArm node=458 slot=52 offset=(-0.723724,0.185665,-0.018698) rotation=37.566deg
+leftLowerArm node=460 slot=57 offset=(-0.723724,0.185665,-0.018698) rotation=37.566deg
+leftHand node=462 slot=63 offset=(-0.739483,0.19105,0.0385464) rotation=40.0294deg
+rightUpperArm node=400 slot=13 offset=(1.72236,1.59435,0.128656) rotation=80.7824deg
+rightLowerArm node=402 slot=18 offset=(1.9729,2.26435,0.113636) rotation=93.6167deg
+rightHand node=404 slot=24 offset=(2.08145,2.8414,0.0689528) rotation=103.11deg

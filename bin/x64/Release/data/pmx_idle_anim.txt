@@ -1,0 +1,10 @@
+clip=idle clipTime=0 time=1.29635 speech=0
+head node=9 slot=9 offset=(0.0182864,0.00144564,-0.0413891) rotation=0.909137deg
+upperBody node=6 slot=6 offset=(0.0182627,0.00446376,0) rotation=0.44937deg
+hips node=2 slot=2 offset=(0,0.00439405,0) rotation=0deg
+leftUpperArm node=52 slot=52 offset=(-0.0208391,0.00751304,0) rotation=0.362617deg
+leftLowerArm node=57 slot=57 offset=(-0.0208391,0.00751301,0) rotation=0.362617deg
+leftHand node=63 slot=63 offset=(-0.0208391,0.00751312,0) rotation=0.362617deg
+rightUpperArm node=13 slot=13 offset=(0.0572918,0.00790753,0) rotation=1.26238deg
+rightLowerArm node=18 slot=18 offset=(0.0572918,0.00790758,0) rotation=1.26238deg
+rightHand node=24 slot=24 offset=(0.0572918,0.00790757,0) rotation=1.26238deg

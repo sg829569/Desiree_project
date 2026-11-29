@@ -1,0 +1,4 @@
+FROM qwen3-vl:4b
+PARAMETER num_ctx 8192
+PARAMETER num_predict 1024
+SYSTEM /no_think
